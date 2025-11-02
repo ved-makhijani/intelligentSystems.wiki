@@ -8,4 +8,6 @@
 
 [Week_5.pdf](https://github.com/user-attachments/files/22677703/Week_5.pdf)
 
-[Week_6.pdf](https://github.com/user-attachments/files/22871888/Week_6.pdf)
+[Week_6_revised.pdf](https://github.com/user-attachments/files/23288567/Week_6_revised.pdf)
+
+[Week_7.pdf](https://github.com/user-attachments/files/23288570/Report_7.1.pdf)
